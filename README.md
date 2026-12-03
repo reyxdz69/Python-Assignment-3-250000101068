@@ -1,12 +1,5 @@
 # Python Programming Assignment 3 – B.Tech
 
-Strings, lists, tuples and sets. Each of the 50 exercises runs from the terminal with Python 3.9 or newer. No extra packages are required.
-
-```sh
-python Q01.py
-```
-
-Try Q05 with `Never odd or even` and Q12 with a repeated character. Q12 and Q34 show zero-based indices. Q31 asks for a position starting at 1.
 
 | Question | File | Exercise |
 | --- | --- | --- |
